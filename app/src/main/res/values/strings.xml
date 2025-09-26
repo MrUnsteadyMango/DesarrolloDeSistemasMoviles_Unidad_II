@@ -1,0 +1,20 @@
+<resources>
+    <!-- Títulos -->
+    <string name="title_el_grito">El Grito</string>
+    <string name="title_nacimiento_venus">El Nacimiento de Venus</string>
+    <string name="title_capilla_sixtina">La Capilla Sixtina</string>
+    <string name="title_joven_perla">La Joven de la Perla</string>
+    <string name="title_muerte_marat">La Muerte de Marat</string>
+    <string name="title_noche_estrellada">La Noche Estrellada</string>
+    <string name="title_persistencia_memoria">La Persistencia de la Memoria</string>
+
+    <!-- Artistas -->
+    <string name="artist_el_grito">Edvard Munch</string>
+    <string name="artist_nacimiento_venus">Sandro Botticelli</string>
+    <string name="artist_capilla_sixtina">Miguel Ángel</string>
+    <string name="artist_joven_perla">Johannes Vermeer</string>
+    <string name="artist_muerte_marat">Jacques-Louis David</string>
+    <string name="artist_noche_estrellada">Vincent van Gogh</string>
+    <string name="artist_persistencia_memoria">Salvador Dalí</string>
+    <string name="app_name" />
+</resources>
